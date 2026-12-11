@@ -7,7 +7,7 @@ Built with **Node.js, Express, TypeScript, MongoDB (Mongoose), JWT** and documen
 
 ## Demo video
 
-[▶ docs/demo.mp4](docs/demo.mp4) — the test suite running, then a full Swagger walkthrough: register, authorize with the JWT, add a movie, two users review it, the movie shows `reviewCount` and `averageRating`, search by genre, and the business rules (second review → 409, editing someone else's movie → 403).
+[▶ Watch the demo](https://amitay1.github.io/movie-reviews-api/) (file: [docs/demo.mp4](docs/demo.mp4)) — the test suite running, then a full Swagger walkthrough: register, authorize with the JWT, add a movie, two users review it, the movie shows `reviewCount` and `averageRating`, search by genre, and the business rules (second review → 409, editing someone else's movie → 403).
 
 ## Features
 
