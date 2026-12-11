@@ -5,6 +5,10 @@ Built with **Node.js, Express, TypeScript, MongoDB (Mongoose), JWT** and documen
 
 > Course: Advanced Topics in AI Systems & Web Applications (Dr. Menashe Eliav) — Assignment 1
 
+## Demo video
+
+[▶ docs/demo.mp4](docs/demo.mp4) — the test suite running, then a full Swagger walkthrough: register, authorize with the JWT, add a movie, two users review it, the movie shows `reviewCount` and `averageRating`, search by genre, and the business rules (second review → 409, editing someone else's movie → 403).
+
 ## Features
 
 | Area | What it does |
